@@ -4,3 +4,4 @@ plotly
 matplotlib
 statsmodels
 tqdm
+scikit-learn
